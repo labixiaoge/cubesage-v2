@@ -1,0 +1,1 @@
+{"description":"CubeSage v2: a deterministic Rubik's Cube solver for make.fun rubiks-cube-solver-01-run-20261129 (Kociemba two-phase, TwistFlip pruning, six-axis search, node-budgeted)","license":"MIT","name":"cubesage-v2","type":"module","version":"2.0.0"}
